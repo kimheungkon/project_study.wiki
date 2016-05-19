@@ -1,14 +1,15 @@
-**기본문서**
+HTML 하이퍼 텍스트 마크업 랭기지
 
-ul(unorder list)
-	li(list item)
-ol(order list)
-	li
-dl(definiton list)
-	dt(definition title)
-	dd(definition description)
+기본문서
 
-
-````
-
-> html을 작성할때
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>웹 타이틀 제목</title>
+  사이트정보 
+</head>
+<body>
+  컨테츠가 보이는곳
+</body>
+</html>
