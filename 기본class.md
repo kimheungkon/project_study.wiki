@@ -1,18 +1,13 @@
 **기본문서**
 
-````
+ul(unorder list)
+	li(list item)
+ol(order list)
+	li
+dl(definiton list)
+	dt(definition title)
+	dd(definition description)
 
-<!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="utf-8">
-        <title></title>
-    </head>
-    <body>
-        hello world <bdi dir="auto"></bdi>
-        hjhjkjk
-    </body>
-</html>
 
 ````
 
