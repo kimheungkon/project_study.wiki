@@ -1,4 +1,4 @@
-### background
+# background
 
 * background는 배경을 말한다.
 
