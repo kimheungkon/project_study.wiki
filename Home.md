@@ -12,7 +12,10 @@
 
 ## git
 * [[git 설치]]
-* [[명령어 정리]]
+* [[git 명령어 정리]]
+* [[git ignore]]
+* [[git github 연동]]
+* [[github desktop]]
 
 
 ## html
