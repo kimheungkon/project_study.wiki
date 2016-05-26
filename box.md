@@ -145,6 +145,8 @@
 * body의 기본 margin은 8px이다.
 
 
+***
+
 * ````{ width: 200px; height: 200px; border: 1px #F00 solid; padding: 10px; margin:15px; }````
 
  > 전체 가로값 = 가로200+ 선굵기2(1+1)+ 안쪽여백20(10+10)+ 밖의여백30(15+15) =254이다.
