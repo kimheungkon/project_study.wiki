@@ -1,5 +1,3 @@
-# background
-
 * background는 배경을 말한다.
 
 * "background:값, 색상, 선의종류등등 ;" 으로 적는다.
