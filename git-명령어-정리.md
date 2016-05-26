@@ -28,20 +28,24 @@
 
  > 내 컴퓨터 상에 저장 시킨 파일(commit된 파일)을 github(원격저장소)로 보낸다.
 
-## git config
+* git config
 
-기본 설정을 볼 수 있다.
-git config --global --list
+ > 기본 설정을 볼 수 있다.
 
-user list 확인 가능하다.
-git config --global --unset user.name"유저이름"
+* git config --global --list
 
-user name을 지울수 있다.
+ > user list 확인 가능하다.
 
-user name 대신 user email"유저이메일"를 넣으면 유저 이메일도 지울 수 있다.
-clear
+* git config --global --unset user.name"유저이름"
 
-화면상의 모든 글자를 지워준다.
-ls
+ > user name을 지울수 있다.
 
-올린 파일 리스트를 볼 수 있다.
+ > user name 대신 user email"유저이메일"를 넣으면 유저 이메일도 지울 수 있다.
+
+* clear
+
+ > 화면상의 모든 글자를 지워준다.
+
+* ls
+
+ >올린 파일 리스트를 볼 수 있다.
