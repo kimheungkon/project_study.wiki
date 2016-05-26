@@ -4,3 +4,4 @@
 * file > settings > install > git-plus 검색 > git-plus install
 * ctrl+shift+h > pull하면 업데이트된 버전을 불러온다(github 데스크를 사용하지 않고 git add, git commit, git push 등 가능)
 * view > panes > split right, split down... 등(여러창 보기)
+* div.*4+tab : 디브클래스 태그 4개 만들어줌
