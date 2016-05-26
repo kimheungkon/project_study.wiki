@@ -4,6 +4,7 @@
 
 ## atom
 * [[atom 설치]]
+* [[atom 사용팁]]
 * [[emmet 설치방법]]
 * [[emmet 사용방법]]
 * [[theme 변경방법]]
