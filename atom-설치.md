@@ -1,4 +1,4 @@
-* http://www.atom.io에 접속
+* http://www.atom.io 에 접속
 
 * Download Windows 또는 Mac Installer 한다.
 
