@@ -98,4 +98,4 @@
 
 * ex) border-width:TOPpx RIGHTpx BOTTOMpx LEFTpx; 순서로 사용한다.
 
- > 시계방향으로 쓴다.
+> 시계방향으로 쓴다.
