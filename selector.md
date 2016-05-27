@@ -1,3 +1,5 @@
+* http://www.w3schools.com/cssref/css_selectors.asp
+
 * 엘리먼트에게 스타일명령을 하기위한 방법이다.
 ````
 p 태그 선택방법
