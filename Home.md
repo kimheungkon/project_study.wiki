@@ -44,5 +44,7 @@
 * [[float]] 
 * [[layout]] 
 * [[clear]] 
+* [[cascading]] 
+* [[selector]] 
 
 ## [[etc.]]
