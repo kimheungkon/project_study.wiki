@@ -14,3 +14,7 @@
 * 다른사람 edit창 열기 : 상대방이 edit창 오른쪽 상단 share에서 나를 초대(invite people) > shared with me > open > 오른쪽상단 아이콘클릭 > open active file
 
 
+***
+
+* 코딩 연습
+https://jsfiddle.net/#&togetherjs=bdHVnFvzR2
