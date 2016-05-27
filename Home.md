@@ -43,6 +43,6 @@
 * [[overflow]] 
 * [[float]] 
 * [[layout]] 
-
+* [[clear]] 
 
 ## [[etc.]]
