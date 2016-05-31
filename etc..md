@@ -1,5 +1,3 @@
-* 크롬에서 개발자도구 보기 : F12키
-
 ### firefox
 
 * 개발자도구 보기 : F12키 또는 shift+F5
@@ -44,7 +42,7 @@ http://entitycode.com/
 
 ***
 
-
+* 크롬에서 개발자도구 보기 : F12키
 * sublimetext
 * emmet live style
 * emmet re-view
