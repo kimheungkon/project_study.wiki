@@ -38,7 +38,7 @@ http://docs.emmet.io/
 ````
 &nbsp;  &amp;  &copy;  &lt; &gt; ....
 ````
-http://entitycode.com/
+* http://entitycode.com/
 
 ***
 
