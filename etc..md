@@ -39,3 +39,12 @@ http://docs.emmet.io/
 &nbsp;  &amp;  &copy;  &lt; &gt; ....
 ````
 http://entitycode.com/
+
+***
+
+* ***
+
+* sublimetext
+* emmet live style
+* emmet re-view
+* http://stackoverflow.com/
