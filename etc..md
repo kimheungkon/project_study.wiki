@@ -42,7 +42,6 @@ http://entitycode.com/
 
 ***
 
-* ***
 
 * sublimetext
 * emmet live style
