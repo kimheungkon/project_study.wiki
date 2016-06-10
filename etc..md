@@ -55,5 +55,12 @@ http://docs.emmet.io/
 
 ***
 
+### C9에서 less
+* bash(window>new terminal)에 다음과 같이 입력
+--> lessc common.less common.css
+: common.less 수정을 common.css과 컴파일(동기화) 시켜줌
+
+***
+
 ### 칼라css를 자동으로 만들어 주는 사이트
 * http://www.colorzilla.com/gradient-editor/
