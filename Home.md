@@ -47,5 +47,9 @@
 * [[cascading]] 
 * [[selector]] 
 * [[position]] 
+* [[animation]] 
+* [[display]] 
+* [[font]] 
+* [[vertical]] 
 
 ## [[etc.]]
