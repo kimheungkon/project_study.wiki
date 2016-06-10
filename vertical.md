@@ -1,7 +1,7 @@
-1. inline = 장평에 대해, 장평 안에서의 높낮이(라인헤이트 안에서의 배치)
+1. inline = 장평에 대해, 장평 안에서의 높낮이(line-height 안에서의 배치)
 
 2. inline-block = 장평에 대해, 장평 안에서의 높낮이
 
-3. table-cell=박스 안에서의 중간배치
+3. table-cell = 박스 안에서의 중간배치
 
 4. block은 안먹힌다.
