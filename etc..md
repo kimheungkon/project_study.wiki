@@ -52,3 +52,8 @@ http://docs.emmet.io/
 
 ### simpless
 * http://wearekiss.com/simplesss에서 다운로드 설치
+
+***
+
+### 칼라css를 자동으로 만들어 주는 사이트
+* http://www.colorzilla.com/gradient-editor/
