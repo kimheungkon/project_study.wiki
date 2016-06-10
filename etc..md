@@ -56,9 +56,13 @@ http://docs.emmet.io/
 ***
 
 ### C9에서 less
-* bash(window>new terminal)에 다음과 같이 입력
---> lessc common.less common.css
-: common.less 수정을 common.css과 컴파일(동기화) 시켜줌
+1. less폴더 만들고 index.html 생성/ less폴더 아래 less폴더 만들고 common.less파일 생성
+2. less>less>common.less파일을 수정 저장
+3. bash(window>new terminal)에 다음과 같이 입력
+````
+lessc common.less common.css
+````
+: less>less폴더에 common.css파일이 만들어지고 common.less 수정본이 common.css에 컴파일(동기화) 시켜줌
 
 ***
 
