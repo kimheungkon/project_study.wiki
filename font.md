@@ -16,37 +16,39 @@
 
 3. em = 퍼센트로 사용해서 한다.
 
-1em은 100% 이다.
+ > 1em은 100% 이다.
 
-ex) 16px을 기준으로 12px로 사용하고 싶을때,
+ > ex) 16px을 기준으로 12px로 사용하고 싶을때,
 
-12/16으로 계산한 값을 쓴다.(사용할 폰트 사이즈/16)
+ > 12/16으로 계산한 값을 쓴다.(사용할 폰트 사이즈/16)
 
-브라우저마다 폰트 사이즈가 다르기 때문에 px보다 em을 사용하는 것이 더 좋다.(em 단위 잘 사용해보장!!)
+ > 브라우저마다 폰트 사이즈가 다르기 때문에 px보다 em을 사용하는 것이 더 좋다.(em 단위 잘 사용해보장!!)
 
-반응형, 모바일 사이트에서 많이 보게 된다.
+ > 반응형, 모바일 사이트에서 많이 보게 된다.
 
-부모의 아들의 아들의 아들에게 다단계처럼 퍼센트를 줄수 있다.
-
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<title>Document</title>
-<style type="text/css">
+ > 부모의 아들의 아들의 아들에게 다단계처럼 퍼센트를 줄수 있다.
+````
+ <!doctype html>
+ <html lang="en">
+ <head>
+ <meta charset="UTF-8">
+ <title>Document</title>
+ <style type="text/css">
     body{font-size:3em;}
     span{font-size:0.75em;}    
     span>span>span{font-size:3rem;}
-</style> 
-</head>
-<body>
+ </style> 
+ </head>
+ <body>
   <span>hello world
       <span>hello world
            <span>hello world</span>
       </span>
   </span>
-</body>
-</html>````
+ </body>
+ </html>````
+````
+
 rem = {font-size:1em;}
 
 변경된 em사이즈를 기본 폰트 사이즈로 돌릴 때 사용한다.
