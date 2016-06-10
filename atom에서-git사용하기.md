@@ -1,6 +1,6 @@
 ## git plus설치하기
 
-* atom 프로그램을 킨다.
+* atom 프로그램을 실행한다.
 * file → settings → install → install packages 에서 'git plus'를 검색한다.
 * git plus를 설치한다.
 
