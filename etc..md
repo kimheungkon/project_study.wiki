@@ -34,7 +34,7 @@ http://docs.emmet.io/
 
 ***
 
-* entitycode 참고
+### entitycode
 ````
 &nbsp;  &amp;  &copy;  &lt; &gt; ....
 ````
